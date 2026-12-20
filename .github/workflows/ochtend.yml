@@ -1,0 +1,65 @@
+name: Ochtendrapport Heyma
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ochtend.yml']
+  schedule:
+    - cron: '0 7 * * *'
+      timezone: 'Europe/Amsterdam'
+permissions:
+  contents: read
+concurrency:
+  group: ochtendrapport
+  cancel-in-progress: false
+jobs:
+  rapport:
+    if: github.repository == 'FrankPostDura/Frank-Dura' && github.event.repository.id == 1504522234 && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Controleer lokale invoer
+        run: python3 -B testen.py
+      - name: Haal vorige openbare indexen op
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: uitvoer/ochtend/monitor/*.index.json
+          key: heyma-publiek-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: heyma-publiek-v1-
+      - name: Vernieuw de openbare gegevens
+        id: meting
+        run: python3 -B ochtend.py --live
+      - name: Bewaar uitsluitend de indexen van de laatste geslaagde bronmetingen
+        if: always() && steps.meting.outcome != 'skipped' && hashFiles('uitvoer/ochtend/monitor/*.index.json') != ''
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: uitvoer/ochtend/monitor/*.index.json
+          key: heyma-publiek-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Toon rapport of meld uitval
+        if: always()
+        shell: bash
+        run: |
+          shopt -s nullglob
+          files=(uitvoer/ochtend/*/ochtend.md)
+          if [ "${#files[@]}" != 1 ]; then
+            echo "Geen betrouwbaar rapport beschikbaar. Controleer de uitvoering." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          cat "${files[0]}" >> "$GITHUB_STEP_SUMMARY"
+          for file in uitvoer/ochtend/*/week.md; do
+            cat "$file" >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Bewaar rapport en openbare brongegevens
+        if: always() && hashFiles('uitvoer/ochtend/*/ochtend.md') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ochtendrapport-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            uitvoer/ochtend/*/ochtend.md
+            uitvoer/ochtend/*/week.md
+            uitvoer/ochtend/*/bewijs.json
+          retention-days: 7
+          if-no-files-found: error
