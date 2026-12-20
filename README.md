@@ -2,7 +2,7 @@
 
 **Openbare demonstratie.** Hier staan 17 Codex-rollen, een buurtscan, een rekenproef en het dagelijkse ochtendrapport. Gebruik uitsluitend openbare of fictieve gegevens. Bestanden, issues, logboeken en rapporten kunnen voor iedereen zichtbaar zijn.
 
-[**Begin hier · Bekijk de vijf rolproeven en lees het ochtendrapport**](proeven/README.md)
+[**Open het laatste ochtendrapport**](https://github.com/FrankPostDura/Frank-Dura/blob/rapport/Ochtendrapport.md) · [Bekijk de vijf rolproeven](proeven/README.md)
 
 [Download de demonstratie](https://raw.githubusercontent.com/FrankPostDura/Frank-Dura/main/Heyma-demo.html) en open het opgeslagen HTML-bestand in je browser. Bekijk ook [het ochtendrapport in Actions](https://github.com/FrankPostDura/Frank-Dura/actions/workflows/ochtend.yml), [de 17 rollen](kader/rollen.txt) en [de rekenproef](toets/README.md).
 
@@ -11,7 +11,7 @@ Open **Heyma-demo.html** voor de vaste demonstratie van 20 december 2026. Het mo
 ## GitHub Actions
 Een wijziging van de ochtendworkflow op main start een bronproef. Gebruik voor een losse run **Actions → Ochtendrapport Heyma → Run workflow** op main. De taak is begrensd tot deze repository. Het schema start vervolgens dagelijks om 07.00 uur in Europe/Amsterdam op de standaardbranch main. GitHub kan de start uitstellen of overslaan bij drukte. Voor een harde levertermijn is bewaking op een beheerde host nodig. Er kunnen Actions-minuten en opslag worden verbruikt.
 
-De samenvatting verschijnt in de uitgevoerde taak. Het downloadbare archief bevat ochtend.md en bewijs.json, op maandag ook week.md. De bewaartermijn voor het archief is zeven dagen. Logs, samenvattingen en caches volgen GitHub-instellingen. De taak verstuurt geen mail en werkt geen ChatGPT-pagina bij. Stop de planning via Actions → Ochtendrapport Heyma → Disable workflow. Activeer niet tegelijk de alternatieve systeemdienst.
+De samenvatting verschijnt in de uitgevoerde taak. Een afzonderlijke publicatiestap werkt alleen Ochtendrapport.md op de branch rapport bij. Dat bestand krijgt ook op maandag de weekselectie. Bij een mislukte bronmeting verschijnt een waarschuwing. Controleer de datum omdat ook de publicatiestap kan mislukken. Dit bestand en de geschiedenis zijn openbaar. Het downloadbare archief bevat ochtend.md en bewijs.json, op maandag ook week.md. De bewaartermijn voor het archief is zeven dagen. Logs, samenvattingen en caches volgen GitHub-instellingen. De taak verstuurt geen mail en werkt geen ChatGPT-pagina bij. Stop de planning via Actions → Ochtendrapport Heyma → Disable workflow. Activeer niet tegelijk de alternatieve systeemdienst.
 
 De taak vergelijkt openbare publicaties en RVO-pagina’s met de laatst bewaarde index per bron. Bij ontbrekende of verlopen cache is de volgende run een nulmeting. Geen volledige historie. Controleer uitval in de samenvatting en de status van de taak. Controleer wijzigingen aan agents en workflows vóór samenvoegen. Er zijn geen API-sleutels nodig.
 

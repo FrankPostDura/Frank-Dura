@@ -63,3 +63,58 @@ jobs:
             uitvoer/ochtend/*/bewijs.json
           retention-days: 7
           if-no-files-found: error
+  leesversie:
+    name: Openbare leesversie op de rapportbranch
+    needs: rapport
+    if: always() && !cancelled() && github.repository == 'FrankPostDura/Frank-Dura' && github.event.repository.id == 1504522234 && github.ref == 'refs/heads/main' && needs.rapport.result != 'skipped'
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Lees het rapport van deze uitvoering
+        if: needs.rapport.result == 'success'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ochtendrapport-${{ github.run_id }}-${{ github.run_attempt }}
+          path: meting
+      - name: Werk uitsluitend het vaste rapport bij
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULTAAT: ${{ needs.rapport.result }}
+        shell: python
+        run: |
+          import base64, datetime, json, os, re, subprocess
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          root = Path('meting')
+          datum = datetime.datetime.now(ZoneInfo('Europe/Amsterdam'))
+          run = 'https://github.com/FrankPostDura/Frank-Dura/actions/runs/' + str(int(os.environ['GITHUB_RUN_ID']))
+          if os.environ['RESULTAAT'] == 'success':
+              path, = list(root.rglob('ochtend.md'))
+              if path.is_symlink() or path.stat().st_size > 32000:
+                  raise SystemExit('Onverwacht rapportbestand')
+              body = path.read_text(encoding='utf-8')
+              if not body.startswith('# Ochtendrapport Heyma · ') or body.count('## ') != 4:
+                  raise SystemExit('Onverwachte indeling')
+              week = list(root.rglob('week.md'))
+              if len(week) == 1 and not week[0].is_symlink() and week[0].stat().st_size < 48000:
+                  body += '\n---\n\n' + week[0].read_text(encoding='utf-8')
+              if '<' in body or '>' in body or re.search(r'https?://(?!zoek\.officielebekendmakingen\.nl/|www\.rvo\.nl/)',body):
+                  raise SystemExit('Onverwachte inhoud of externe link')
+          else:
+              body = '# Ochtendrapport Heyma · onvolledige meting\n\nDe broncontrole of verwerking is niet voltooid. Controleer de taak en de bronnen handmatig.\n'
+          body += f'\n---\n\nBijgewerkt op {datum:%d-%m-%Y om %H.%M} Nederlandse tijd · [Uitvoering en broncontrole]({run})\n'
+          endpoint = 'repos/FrankPostDura/Frank-Dura/contents/Ochtendrapport.md'
+          def api(*args, payload=None):
+              result = subprocess.run(['gh','api','--hostname','github.com',*args],check=True,
+                  text=True,input=json.dumps(payload) if payload else None,stdout=subprocess.PIPE)
+              return json.loads(result.stdout)
+          prior = api(endpoint+'?ref=rapport')
+          if prior.get('type')!='file' or prior.get('path')!='Ochtendrapport.md':
+              raise SystemExit('Onverwacht doel')
+          update = {'message':f'Openbare bronmeting van {datum:%d-%m-%Y}', 'branch':'rapport',
+                    'sha':prior['sha'], 'content':base64.b64encode(body.encode('utf-8')).decode('ascii')}
+          result = api(endpoint, '--method','PUT','--input','-',payload=update)
+          assert result['content']['path'] == prior['path']

@@ -9,7 +9,8 @@ import werkdag
 
 def tekst(waarde):
     # Externe titels zijn tekst, nooit GitHub-opmaak of taakopdrachten.
-    return re.sub(r'[^\w .,/–’äöéëü-]', ' ', ' '.join(str(waarde).split()))[:190]
+    schoon=' '.join(re.sub(r'[^\w .,/–’äöéëü-]', ' ', str(waarde)).split())
+    return schoon if len(schoon)<=190 else schoon[:189].rsplit(' ',1)[0]+'…'
 
 def link(bron, item):
     adres = urlsplit(item["url"])
@@ -23,6 +24,42 @@ def rang(item):
     return (item['status'] in {'nieuw in selectie','gewijzigd'},
             bool(re.search(r'transform|functiewijzig|woning|verduurzam|herbestem|renovatie|huur|isolatie', item['titel'],re.I)),
             item['datum'],item['id'])
+
+def aanleiding(titel):
+    """Zoeksporen uit de titel, ook waar het type ingreep ontbreekt."""
+    if re.search(r'\b(?:kappen|kapvergunning|bomenkap|nieuwbouw\w*)\b',titel,re.I):
+        return None
+    for reden,patroon in [
+        ('Functiewijziging',r'\b(?:herbestem\w*|functiewijzig\w*|transformati\w*|transformeren|herontwikkeling)\b'),
+        ('Bestaande bouw',r'\b(?:verbouw\w*|renovat\w*|renoveren|optoppen|splitsen|verduurzam\w*|isolatie)\b'),
+        ('Meerdere nummers in titel',r'\b\d{1,4}[a-z]?\s+en\s+\d{1,4}[a-z]?\b|\b\d{4}\s?[a-z]{2}\b.+\b\d{4}\s?[a-z]{2}\b')]:
+        if re.search(patroon,titel,re.I):
+            return reden
+    return None
+
+def fase(titel):
+    if re.match(r'^Aangevraagde omgevingsvergunning\b',titel,re.I):
+        return 'Aanvraag'
+    if re.match(r'^Verleende omgevingsvergunning\b',titel,re.I):
+        return 'Verlening'
+    return 'Status te toetsen'
+
+def statusregel(bron,item):
+    label={'gelijk':'ongewijzigd','nulmeting':'nulmeting','nieuw in selectie':'nieuw in selectie',
+           'gewijzigd':'gewijzigd'}.get(item['status'],'onbekend')
+    return f"{tekst(item['datum'])} · {link(bron,item)} · {label}"
+
+def uitlichten(rijen):
+    keuzes=[]
+    gezien=set()
+    for item in rijen:
+        titel=' '.join(item['titel'].casefold().split())
+        reden=aanleiding(titel)
+        if reden and titel not in gezien:
+            keuzes.append((reden,item))
+            gezien.add(titel)
+    # Eerst inhoudelijke termen, dan zwakkere signalen op adresniveau.
+    return sorted(keuzes,key=lambda paar:paar[0]=='Meerdere nummers in titel')[:3]
 
 def samenstellen(obj,buurt,perceel,monitor,selecties,live):
     _,fouten=werkdag.rapport(obj,buurt,perceel,monitor,live)
@@ -47,12 +84,31 @@ def samenstellen(obj,buurt,perceel,monitor,selecties,live):
         verschil=('nulmeting' if status['eerste_meting'] else f"{status['mutaties']} nieuw of gewijzigd sinds de vorige geslaagde meting")
         regels.append(f"**{naam}** · {status['selectie']} geselecteerd uit {status['gelezen']} · {verschil}.")
         week.append(verschil.capitalize()+'.')
-        for i,item in enumerate(rijen):
-            regel=f"- {tekst(item['datum'])} · {link(k,item)} · {tekst(item['status'])}"
-            if i<3 and item['status']!='gelijk':
+        if k=='koop':
+            keuzes=uitlichten(rijen)
+            ids={item['id'] for _,item in keuzes}
+            overig=[r for r in rijen if r['status'] in {'nieuw in selectie','gewijzigd'} and r['id'] not in ids]
+            if overig:
+                regels.append('**Overige mutaties · maximaal drie**')
+                regels.extend('- '+statusregel(k,item) for item in overig[:3])
+            if keuzes:
+                regels.append('**Bestaande bouw · te onderzoeken op basis van de titel**')
+                for reden,item in keuzes:
+                    regels.append(f"- {fase(item['titel'])} · {reden} · {statusregel(k,item)}")
+                regels.append('Lees de volledige publicatie. Meerdere nummers alleen bewijzen geen herontwikkeling of beschikbare opdracht.')
+            else:
+                regels.append('Geen aanwijzingen voor herontwikkeling in de bekeken titels. De ingreep kan alleen in de publicatietekst staan.')
+            week.extend('- '+statusregel(k,item) for item in rijen[:12])
+        else:
+            opties=sorted(rijen,key=lambda r:(r['status'] in {'nieuw in selectie','gewijzigd'},
+                         urlsplit(r['url']).path.rstrip('/').split('/')[-1] in {'svoh','svve','dumava'}),reverse=True)
+            optie=next((r for r in opties if re.search(r'\b(?:SVOH|SVVE|DUMAVA|huurwoningen|vastgoed)\b',r['titel'],re.I)),None)
+            if optie:
+                regel='**Te verifiëren optie** · '+statusregel(k,optie)
                 regels.append(regel)
-            if i<12:
                 week.append(regel)
+            else:
+                regels.append('Geen specifieke optie geselecteerd voor huurwoningen, VvE’s of maatschappelijk vastgoed.')
     regels+=['**Business Developer** · Controleer bij de eigenaar of een concrete opdracht openstaat. Laat de subsidiespecialist de regelingstekst en openstelling toetsen.',
              '## Risico’s en onzekerheden']
     if obj.get('controlepunten'):

@@ -23,7 +23,10 @@ class Ochtend(unittest.TestCase):
             for item in self.r[k]:item['status']='gelijk'
         dag,week,_=self.meet()
         self.assertIsNone(week)
-        self.assertNotIn('https://',dag)
+        self.assertIn('ongewijzigd',dag)
+        self.assertIn('Meerdere nummers in titel',dag)
+        self.assertNotIn('Overige mutaties',dag)
+        self.assertEqual(dag.count('https://www.rvo.nl/'),1)
         self.assertIn('0 nieuw',dag)
     def test_deeluitval(self):
         self.m['bronnen']['koop']={'status':'onbekend'}
@@ -41,3 +44,27 @@ class Ochtend(unittest.TestCase):
     def test_telling(self):
         with self.assertRaises(ValueError):
             o.samenstellen(self.obj,self.b,self.p,self.m,self.r,True)
+
+    def test_selectie_op_titel(self):
+        basis=self.r['koop'][0]
+        self.r['koop']=[dict(basis,id=str(i),titel=t,status='nieuw in selectie') for i,t in enumerate([
+            'Aangevraagde omgevingsvergunning renovatie A',
+            'Verleende omgevingsvergunning transformatie B',
+            'Ontwerp omgevingsvergunning verbouw C',
+            'Ontwerp omgevingsvergunning verbouw C',
+            'Aangevraagde omgevingsvergunning voor kappen op plein 2 en 3'])]
+        dag,_,_=self.meet()
+        self.assertIn('Aanvraag · Bestaande bouw',dag)
+        self.assertIn('Verlening · Functiewijziging',dag)
+        self.assertIn('Status te toetsen · Bestaande bouw',dag)
+        self.assertIn('Overige mutaties',dag)
+        self.assertIn('nieuw in selectie',dag)
+        self.assertEqual(len(o.uitlichten(self.r['koop'])),3)
+        self.assertIsNone(o.aanleiding('Nieuwbouwappartementen op nummers 12 en 14'))
+        self.assertIsNone(o.aanleiding('Kappen, weg 12 en 14'))
+        self.assertEqual(o.fase('Verleende en geweigerde omgevingsvergunning'),'Status te toetsen')
+
+    def test_geen_aanwijzing(self):
+        self.r['koop']=self.r['koop'][:1]
+        dag,_,_=self.meet()
+        self.assertIn('Geen aanwijzingen',dag)

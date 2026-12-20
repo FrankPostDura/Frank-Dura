@@ -4,7 +4,7 @@
 
 ## Ochtendrapport lezen op je telefoon
 
-Open [de lijst met ochtendrapporten](https://github.com/FrankPostDura/Frank-Dura/actions/workflows/ochtend.yml), kies de meest recente uitvoering en bekijk de samenvatting. Let op de datum en de status van elke bron. Het eerste rapport is een nulmeting. Als de vorige index ontbreekt, begint de vergelijking voor die bron opnieuw. Op maandag komt er een weekselectie bij.
+Ga direct naar de [actuele leesversie](https://github.com/FrankPostDura/Frank-Dura/blob/rapport/Ochtendrapport.md). Controleer de datum. Voor details open je [de lijst met ochtendrapporten](https://github.com/FrankPostDura/Frank-Dura/actions/workflows/ochtend.yml), kies de meest recente uitvoering en bekijk de samenvatting. Let op de datum en de status van elke bron. Het eerste rapport is een nulmeting. Als de vorige index ontbreekt, begint de vergelijking voor die bron opnieuw. Op maandag komt er een weekselectie bij.
 
 Open voor de download in een aangemelde GitHub-sessie het onderdeel **Artifacts** onderaan de uitvoering. Het archief met de naam `ochtendrapport` bevat het rapport en de brongegevens en blijft zeven dagen beschikbaar. Er wordt geen e-mail verstuurd. De start staat dagelijks om 07.00 uur Nederlandse tijd gepland. GitHub kan de uitvoering uitstellen.
 
