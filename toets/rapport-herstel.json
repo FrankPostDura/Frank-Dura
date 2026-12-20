@@ -1,0 +1,1183 @@
+{
+  "bron": "DEMO-KANTOOR-01-R2",
+  "invoer": {
+    "bron": "DEMO-KANTOOR-01-R2",
+    "basis": {
+      "mandaat_eur": 12000000,
+      "bvo_m2": 5100,
+      "overig_m2": 1200,
+      "dak_bruikbaar_m2": 700,
+      "procedure_min_eur": 150000,
+      "procedure_dagen": 180,
+      "sociaal_min_pct": 30,
+      "koop_contract_eur": 3200000,
+      "prijs_kantoor_m2": 1900,
+      "prijs_sociaal_m2": 2900,
+      "prijs_vrij_m2": 4600,
+      "pv_eur_m2": 240,
+      "marge_pct": 8,
+      "opslag_pct": 18
+    },
+    "varianten": [
+      {
+        "id": "V00",
+        "woningen": 0,
+        "sociaal": 0,
+        "woning_m2": 0,
+        "kantoor_m2": 3600,
+        "gbo_m2": 3600,
+        "pv_m2": 100,
+        "bouw_eur_m2": 560,
+        "procedure_eur": 0,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 6840000,
+        "investering_eur": 5607200,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V01",
+        "woningen": 44,
+        "sociaal": 14,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 2640,
+        "pv_m2": 160,
+        "bouw_eur_m2": 1370,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 10716000,
+        "investering_eur": 7663136,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V02",
+        "woningen": 48,
+        "sociaal": 15,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 2880,
+        "pv_m2": 220,
+        "bouw_eur_m2": 1440,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 11718000,
+        "investering_eur": 8306000,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V03",
+        "woningen": 50,
+        "sociaal": 15,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 3000,
+        "pv_m2": 280,
+        "bouw_eur_m2": 1510,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 12270000,
+        "investering_eur": 8774696,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V04",
+        "woningen": 54,
+        "sociaal": 17,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 3240,
+        "pv_m2": 340,
+        "bouw_eur_m2": 1580,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 13170000,
+        "investering_eur": 9486944,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V05",
+        "woningen": 56,
+        "sociaal": 17,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 3360,
+        "pv_m2": 400,
+        "bouw_eur_m2": 1650,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 13722000,
+        "investering_eur": 10005200,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V06",
+        "woningen": 58,
+        "sociaal": 24,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 3480,
+        "pv_m2": 460,
+        "bouw_eur_m2": 1720,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 13560000,
+        "investering_eur": 10543280,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V07",
+        "woningen": 60,
+        "sociaal": 24,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 3600,
+        "pv_m2": 520,
+        "bouw_eur_m2": 1790,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 14112000,
+        "investering_eur": 11101184,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      },
+      {
+        "id": "V08",
+        "woningen": 64,
+        "sociaal": 26,
+        "woning_m2": 60,
+        "kantoor_m2": 0,
+        "gbo_m2": 3840,
+        "pv_m2": 580,
+        "bouw_eur_m2": 1860,
+        "procedure_eur": 150000,
+        "koop_eur": 3200000,
+        "eindwaarde_eur": 15012000,
+        "investering_eur": 11942288,
+        "aanvraag": "2027-01-05",
+        "bouwstart": "2027-09-01"
+      }
+    ]
+  },
+  "aspecten": {
+    "A": "Opdracht en positie",
+    "B": "Gebouw en techniek",
+    "C": "Planologie en vergunning",
+    "D": "Locatie en omgeving",
+    "E": "Markt en programma",
+    "F": "Ontwerp en varianten",
+    "G": "Geld en financiering",
+    "H": "Duurzaamheid en sociaal",
+    "I": "Contract en recht",
+    "J": "Proces en stakeholders"
+  },
+  "register": [
+    {
+      "code": "S01",
+      "relatie": "AG",
+      "vraag": "Blijft de berekende investering inclusief koop binnen het mandaat?",
+      "eigenaar": "Ontwikkelaar",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S02",
+      "relatie": "BF",
+      "vraag": "Past het ingetekende GBO binnen de beschikbare gebouwruimte?",
+      "eigenaar": "Ontwerper",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S03",
+      "relatie": "BH",
+      "vraag": "Past het gevraagde PV-oppervlak op het bruikbare dak?",
+      "eigenaar": "Installatieadviseur",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S04",
+      "relatie": "CG",
+      "vraag": "Dekt de begroting de minimale procedurepost bij functiewijziging?",
+      "eigenaar": "Planeconoom",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S05",
+      "relatie": "CJ",
+      "vraag": "Valt de bouwstart buiten de gereserveerde proceduretijd?",
+      "eigenaar": "Procesmanager",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S06",
+      "relatie": "EF",
+      "vraag": "Sluit het programma aan op het ingetekende GBO?",
+      "eigenaar": "Ontwerper",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S07",
+      "relatie": "EG",
+      "vraag": "Sluit de opgegeven eindwaarde aan op de segmentprijzen en het programma?",
+      "eigenaar": "Marktspecialist",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S08",
+      "relatie": "FG",
+      "vraag": "Sluit de opgegeven investering aan op ontwerp, kosten en koop?",
+      "eigenaar": "Planeconoom",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S09",
+      "relatie": "FH",
+      "vraag": "Voldoet het aandeel sociale huur aan de projectambitie bij woningbouw?",
+      "eigenaar": "Ontwikkelaar",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "S10",
+      "relatie": "GI",
+      "vraag": "Komt de in de berekening gebruikte koopprijs overeen met de conceptovereenkomst?",
+      "eigenaar": "Jurist",
+      "status": "SLUIT AAN",
+      "fouten": []
+    },
+    {
+      "code": "R01",
+      "relatie": "AE",
+      "vraag": "Welke klantvraag dekt elke variant en welke variant valt buiten het mandaat?",
+      "eigenaar": "Business Developer",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R02",
+      "relatie": "BC",
+      "vraag": "Welke ingrepen aan constructie of gevel vragen aanvullend onderzoek voor vergunningverlening?",
+      "eigenaar": "Technisch specialist",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R03",
+      "relatie": "BG",
+      "vraag": "Welke onzekerheid over asbest, fundering of installaties ontbreekt in de kostenraming?",
+      "eigenaar": "Kostendeskundige",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R04",
+      "relatie": "CE",
+      "vraag": "Welke regel beperkt de beoogde functie, woningmix of gebruiksintensiteit?",
+      "eigenaar": "Planoloog",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R05",
+      "relatie": "CI",
+      "vraag": "Welke ontbindende voorwaarde ontbreekt als de vergunning uitblijft?",
+      "eigenaar": "Jurist",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R06",
+      "relatie": "CJ",
+      "vraag": "Wie bewaakt inspraak, bezwaar en beroep en wat is de uiterste actiedatum?",
+      "eigenaar": "Procesmanager",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R07",
+      "relatie": "DE",
+      "vraag": "Welke vergelijkbare transacties in het verzorgingsgebied ondersteunen de afzet en prijs?",
+      "eigenaar": "Marktspecialist",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R08",
+      "relatie": "DH",
+      "vraag": "Welke bewonersgroepen profiteren of ondervinden hinder en welke buurtgegevens staven dit?",
+      "eigenaar": "Adviseur sociale duurzaamheid",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R09",
+      "relatie": "EI",
+      "vraag": "Welke afzet- of huurafspraken zijn afdwingbaar en waar berust de prognose op intenties?",
+      "eigenaar": "Jurist",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R10",
+      "relatie": "GH",
+      "vraag": "Welke investering voor energie of betaalbaarheid ontbreekt bij het wegvallen van subsidie?",
+      "eigenaar": "Planeconoom",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "R11",
+      "relatie": "GI",
+      "vraag": "Hoe zijn indexatie, fiscaliteit en meerwerk verdeeld en waar is dit financieel verwerkt?",
+      "eigenaar": "Jurist en fiscalist",
+      "status": "OPEN",
+      "fouten": []
+    },
+    {
+      "code": "M01",
+      "relatie": "CD",
+      "vraag": "Zijn ruimtelijke gevolgen en belangen van omwonenden aanvaardbaar, en onder welke voorwaarden? Leg uw afweging schriftelijk vast.",
+      "eigenaar": "Onafhankelijke tegenlezer",
+      "status": "OPEN",
+      "fouten": []
+    }
+  ],
+  "varianten": [
+    {
+      "id": "V00",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 5607200,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 3600,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 100,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 0,
+          "operator": "≥",
+          "norm": 0,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 0,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 3600,
+          "operator": "=",
+          "norm": 3600,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 6840000,
+          "operator": "=",
+          "norm": 6840000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 5607200,
+          "operator": "=",
+          "norm": 5607200,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 0,
+          "operator": "≥",
+          "norm": 0,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 6840000,
+      "investering_eur": 5607200,
+      "residu_eur": 3885600,
+      "ruimte_eur": 685600,
+      "stress_residu_eur": 3330240,
+      "stress_ruimte_eur": 130240
+    },
+    {
+      "id": "V01",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 7663136,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 2640,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 160,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 2640,
+          "operator": "=",
+          "norm": 2640,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 10716000,
+          "operator": "=",
+          "norm": 10716000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 7663136,
+          "operator": "=",
+          "norm": 7663136,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 14,
+          "operator": "≥",
+          "norm": 14,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 10716000,
+      "investering_eur": 7663136,
+      "residu_eur": 5395584,
+      "ruimte_eur": 2195584,
+      "stress_residu_eur": 4471334,
+      "stress_ruimte_eur": 1271334
+    },
+    {
+      "id": "V02",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 8306000,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 2880,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 220,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 2880,
+          "operator": "=",
+          "norm": 2880,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 11718000,
+          "operator": "=",
+          "norm": 11718000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 8306000,
+          "operator": "=",
+          "norm": 8306000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 15,
+          "operator": "≥",
+          "norm": 15,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 11718000,
+      "investering_eur": 8306000,
+      "residu_eur": 5674560,
+      "ruimte_eur": 2474560,
+      "stress_residu_eur": 4639932,
+      "stress_ruimte_eur": 1439932
+    },
+    {
+      "id": "V03",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 8774696,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 3000,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 280,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 3000,
+          "operator": "=",
+          "norm": 3000,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 12270000,
+          "operator": "=",
+          "norm": 12270000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 8774696,
+          "operator": "=",
+          "norm": 8774696,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 15,
+          "operator": "≥",
+          "norm": 15,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 12270000,
+      "investering_eur": 8774696,
+      "residu_eur": 5713704,
+      "ruimte_eur": 2513704,
+      "stress_residu_eur": 4606814,
+      "stress_ruimte_eur": 1406814
+    },
+    {
+      "id": "V04",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 9486944,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 3240,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 340,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 3240,
+          "operator": "=",
+          "norm": 3240,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 13170000,
+          "operator": "=",
+          "norm": 13170000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 9486944,
+          "operator": "=",
+          "norm": 9486944,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 17,
+          "operator": "≥",
+          "norm": 17,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 13170000,
+      "investering_eur": 9486944,
+      "residu_eur": 5829456,
+      "ruimte_eur": 2629456,
+      "stress_residu_eur": 4609942,
+      "stress_ruimte_eur": 1409942
+    },
+    {
+      "id": "V05",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 10005200,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 3360,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 400,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 3360,
+          "operator": "=",
+          "norm": 3360,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 13722000,
+          "operator": "=",
+          "norm": 13722000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 10005200,
+          "operator": "=",
+          "norm": 10005200,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 17,
+          "operator": "≥",
+          "norm": 17,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 13722000,
+      "investering_eur": 10005200,
+      "residu_eur": 5819040,
+      "ruimte_eur": 2619040,
+      "stress_residu_eur": 4522308,
+      "stress_ruimte_eur": 1322308
+    },
+    {
+      "id": "V06",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 10543280,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 3480,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 460,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 3480,
+          "operator": "=",
+          "norm": 3480,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 13560000,
+          "operator": "=",
+          "norm": 13560000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 10543280,
+          "operator": "=",
+          "norm": 10543280,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 24,
+          "operator": "≥",
+          "norm": 18,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 13560000,
+      "investering_eur": 10543280,
+      "residu_eur": 5131920,
+      "ruimte_eur": 1931920,
+      "stress_residu_eur": 3788832,
+      "stress_ruimte_eur": 588832
+    },
+    {
+      "id": "V07",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 11101184,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 3600,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 520,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 3600,
+          "operator": "=",
+          "norm": 3600,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 14112000,
+          "operator": "=",
+          "norm": 14112000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 11101184,
+          "operator": "=",
+          "norm": 11101184,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 24,
+          "operator": "≥",
+          "norm": 18,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 14112000,
+      "investering_eur": 11101184,
+      "residu_eur": 5081856,
+      "ruimte_eur": 1881856,
+      "stress_residu_eur": 3657586,
+      "stress_ruimte_eur": 457586
+    },
+    {
+      "id": "V08",
+      "controles": [
+        {
+          "code": "S01",
+          "waarde": 11942288,
+          "operator": "≤",
+          "norm": 12000000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S02",
+          "waarde": 3840,
+          "operator": "≤",
+          "norm": 3900,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S03",
+          "waarde": 580,
+          "operator": "≤",
+          "norm": 700,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S04",
+          "waarde": 150000,
+          "operator": "≥",
+          "norm": 150000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S05",
+          "waarde": 239,
+          "operator": "≥",
+          "norm": 180,
+          "eenheid": "dagen",
+          "klopt": true
+        },
+        {
+          "code": "S06",
+          "waarde": 3840,
+          "operator": "=",
+          "norm": 3840,
+          "eenheid": "m²",
+          "klopt": true
+        },
+        {
+          "code": "S07",
+          "waarde": 15012000,
+          "operator": "=",
+          "norm": 15012000,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S08",
+          "waarde": 11942288,
+          "operator": "=",
+          "norm": 11942288,
+          "eenheid": "€",
+          "klopt": true
+        },
+        {
+          "code": "S09",
+          "waarde": 26,
+          "operator": "≥",
+          "norm": 20,
+          "eenheid": "sociale woningen",
+          "klopt": true
+        },
+        {
+          "code": "S10",
+          "waarde": 3200000,
+          "operator": "=",
+          "norm": 3200000,
+          "eenheid": "€",
+          "klopt": true
+        }
+      ],
+      "eindwaarde_eur": 15012000,
+      "investering_eur": 11942288,
+      "residu_eur": 5068752,
+      "ruimte_eur": 1868752,
+      "stress_residu_eur": 3518971,
+      "stress_ruimte_eur": 318971
+    }
+  ],
+  "afwijkingen": 0,
+  "status": "WACHT OP TOETSING",
+  "vrijgave": false,
+  "sha256": "27a4b301859f8c8002e9fbdc8d1e48ac90265eb065590c769705ac7a8e6bb49d"
+}

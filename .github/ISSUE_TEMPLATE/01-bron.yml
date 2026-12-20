@@ -1,0 +1,50 @@
+name: Bron aansluiten
+description: Beschrijf de beoogde leesproef, minimale toegang en onafhankelijke broncontrole.
+title: "[Bron] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gebruik alleen openbare documentatie en fictieve voorbeelden, ook in de titel.
+        Deel geen interne links, werkelijke dossiergegevens, persoonsgegevens, sleutels of bijlagen.
+        Dit verzoek verleent geen toestemming voor een koppeling.
+  - type: input
+    id: bron
+    attributes:
+      label: Bron of dienst
+      description: Geef de productnaam en eventueel een openbare documentatielink zonder parameters.
+      placeholder: PDOK Kadastrale kaart
+    validations:
+      required: true
+  - type: dropdown
+    id: toegang
+    attributes:
+      label: Verwachte toegang
+      options:
+        - Openbare leesdienst zonder sleutel
+        - Leesdienst met autorisatie
+        - Interne bron met afgeschermde testomgeving
+        - Nog te onderzoeken
+    validations:
+      required: true
+  - type: textarea
+    id: gebruik
+    attributes:
+      label: Onderzoeksvraag en overdracht
+      description: Welke vraag beantwoordt de bron? Welke agent gebruikt de uitkomst en welke vakrol toetst die?
+    validations:
+      required: true
+  - type: textarea
+    id: gegevens
+    attributes:
+      label: Benodigde gegevens en rechten
+      description: Beschrijf op veldniveau wat de dienst ontvangt en teruggeeft. Vermeld eenheid, peildatum, vereiste leesrechten en bekende gebruiksvoorwaarden. Benoem onzekerheden.
+    validations:
+      required: true
+  - type: textarea
+    id: toets
+    attributes:
+      label: Toetsbare acceptatiecriteria
+      description: Welke openbare of fictieve controlewaarde verwacht je? Wat moet het rapport tonen bij uitval, ontbrekende rechten of meer dan één treffer?
+    validations:
+      required: true

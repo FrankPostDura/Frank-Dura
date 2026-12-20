@@ -1,0 +1,187 @@
+{
+  "status": "controle_nodig",
+  "modus": "live",
+  "tijd_utc": "2026-12-20T14:43:41+00:00",
+  "bronnen": {
+    "locatie": {
+      "url": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=3011AD+40&fq=type%3Aadres&fq=postcode%3A3011AD&fq=huisnummer%3A40&rows=10",
+      "tijd_utc": "2026-12-20T14:43:41+00:00",
+      "status": "ontvangen"
+    },
+    "buurtkaart": {
+      "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2024/ogc/v1/collections/buurten/items?buurtcode=BU05990110&limit=2&f=json",
+      "tijd_utc": "2026-12-20T14:43:42+00:00",
+      "status": "ontvangen"
+    },
+    "cbs": {
+      "url": "https://datasets.cbs.nl/odata/v1/CBS/85984NED/Observations?$filter=WijkenEnBuurten%20eq%20%27BU05990110%27",
+      "tijd_utc": "2026-12-20T14:43:42+00:00",
+      "status": "ontvangen"
+    },
+    "definities": {
+      "url": "https://datasets.cbs.nl/odata/v1/CBS/85984NED/MeasureCodes",
+      "tijd_utc": "2026-12-20T14:43:43+00:00",
+      "status": "ontvangen"
+    },
+    "verblijfsobject": {
+      "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/verblijfsobject/items?identificatie=0599010000156729&f=json&limit=2",
+      "tijd_utc": "2026-12-20T14:43:44+00:00",
+      "status": "ontvangen"
+    },
+    "pand": {
+      "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/e3390311-2ee6-5b18-8e81-aabafdaf9d6a?f=json",
+      "tijd_utc": "2026-12-20T14:43:45+00:00",
+      "status": "ontvangen"
+    },
+    "3dbag": {
+      "url": "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0599100000701897",
+      "tijd_utc": "2026-12-20T14:43:45+00:00",
+      "status": "ontvangen"
+    }
+  },
+  "feiten": [
+    {
+      "code": "T001036",
+      "naam": "Aantal inwoners",
+      "waarde": 20440,
+      "eenheid": "aantal",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "80200",
+      "naam": "65 jaar of ouder",
+      "waarde": 2005,
+      "eenheid": "aantal",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "1050010_2",
+      "naam": "Huishoudens totaal",
+      "waarde": 12360,
+      "eenheid": "aantal",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "1050015",
+      "naam": "Eenpersoonshuishoudens",
+      "waarde": 7815,
+      "eenheid": "aantal",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "M000297",
+      "naam": "Woningvoorraad",
+      "waarde": 11131,
+      "eenheid": "aantal",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "M008258",
+      "naam": "Niet-woningvoorraad",
+      "waarde": 1604,
+      "eenheid": "aantal",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "1014850_2",
+      "naam": "Huurwoningen totaal",
+      "waarde": 69,
+      "eenheid": "%",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "A047047",
+      "naam": "In bezit woningcorporatie",
+      "waarde": 17,
+      "eenheid": "%",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "M008208",
+      "naam": "Onbewoonde woningen",
+      "waarde": 7,
+      "eenheid": "%",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "M008209",
+      "naam": "Bouwjaar meer dan tien jaar geleden",
+      "waarde": 80,
+      "eenheid": "%",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "D000028",
+      "naam": "Afstand tot huisartsenpraktijk",
+      "waarde": 0.5,
+      "eenheid": "km",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    },
+    {
+      "code": "D000025",
+      "naam": "Afstand tot grote supermarkt",
+      "waarde": 0.3,
+      "eenheid": "km",
+      "bron": "cbs",
+      "tabeljaar": 2024,
+      "gebied": "BU05990110"
+    }
+  ],
+  "controlepunten": [
+    "3DBAG · controleer val3dity LoD2.2 vóór geometrisch gebruik."
+  ],
+  "vrijgave": "Menselijke toets vereist",
+  "adres": {
+    "weergavenaam": "Coolsingel 40, 3011AD Rotterdam",
+    "nummeraanduiding_id": "0599200000239721",
+    "adresseerbaarobject_id": "0599010000156729",
+    "centroide_ll": "POINT(4.47920127 51.92272076)",
+    "buurtcode": "BU05990110",
+    "buurtnaam": "Stadsdriehoek",
+    "gemeentecode": "0599",
+    "gemeentenaam": "Rotterdam"
+  },
+  "verblijfsobject": {
+    "id": "0599010000156729",
+    "gebruiksoppervlakte_m2": 29319,
+    "gebruiksdoel": "kantoorfunctie",
+    "status": "Verblijfsobject in gebruik"
+  },
+  "pand": {
+    "id": "0599100000701897",
+    "bouwjaar": 1920,
+    "status": "Pand in gebruik",
+    "aantal_verblijfsobjecten": 1
+  },
+  "3dbag": {
+    "dak_p50_m_NAP": 24.705,
+    "maaiveld_m_NAP": 0.325,
+    "dak_p50_boven_maaiveld_m": 24.38,
+    "puntenwolk": "ahn5",
+    "meetjaar": 2023,
+    "val3dity_lod22": "[303]",
+    "gebruik": "Indicatieve dakhoogte. Geen maximale hoogte of inmeting."
+  }
+}

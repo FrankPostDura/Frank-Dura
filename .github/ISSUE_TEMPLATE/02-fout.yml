@@ -1,0 +1,49 @@
+name: Fout melden
+description: Maak een fout reproduceerbaar met openbare of fictieve proefgegevens.
+title: "[Fout] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Vermeld ook in de titel uitsluitend openbare of fictieve informatie.
+        Laat persoons- en dossiergegevens, schermafbeeldingen, logbestanden en inloggegevens weg.
+        Meld een mogelijk beveiligingsincident via het interne meldpunt van de organisatie.
+  - type: dropdown
+    id: effect
+    attributes:
+      label: Grootste gevolg
+      options:
+        - Risico op onjuiste conclusies of overgeslagen menselijke toets
+        - Onjuiste bronwaarde, berekening of eenheid
+        - Proef loopt vast of bron valt uit
+        - Onvolledige of onduidelijke weergave
+        - Anders of nog onbekend
+    validations:
+      required: true
+  - type: input
+    id: omgeving
+    attributes:
+      label: Onderdeel en versie
+      description: Geef de rol of module, softwareversie en of de proef offline of met openbare bronnen draaide.
+      placeholder: Rekencontrole, versie 0.1.1, Python 3.11, offline
+    validations:
+      required: true
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Stappen om de fout te herhalen
+      description: Gebruik de meegeleverde proefbestanden of een minimaal fictief voorbeeld. Laat persoonlijke bestandspaden en toegangsgegevens weg.
+    validations:
+      required: true
+  - type: textarea
+    id: bevinding
+    attributes:
+      label: Verwachte en waargenomen uitkomst
+      description: Geef het verschil en de controle waarmee je het vond. Vermeld waar relevant de openbare bron, de peildatum en de eenheid.
+    validations:
+      required: true
+  - type: textarea
+    id: maatregel
+    attributes:
+      label: Tijdelijke maatregel
+      description: Welke uitkomst moet buiten gebruik blijven? Welke onafhankelijke controle is mogelijk?

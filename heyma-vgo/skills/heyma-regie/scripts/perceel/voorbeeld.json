@@ -1,0 +1,21 @@
+{
+  "status": "indicatief",
+  "vrijgave": false,
+  "nummeraanduiding_id": "0599200000239721",
+  "adrespunt": [
+    4.47920127,
+    51.92272076
+  ],
+  "adresbron_utc": "2026-12-20T14:43:41+00:00",
+  "bron": "Kadaster via PDOK · Kadastrale kaart · selectie op adrespunt",
+  "licentie": "https://creativecommons.org/licenses/by/4.0/deed.nl",
+  "url": "https://api.pdok.nl/kadaster/brk-kadastrale-kaart/ogc/v1/collections/perceel/items?bbox=4.47919127,51.92271076,4.47921127,51.92273076&limit=20&f=json",
+  "opgehaald_utc": "2026-12-20T14:45:05+00:00",
+  "gemeente": "Rotterdam",
+  "akr": "RTD08",
+  "sectie": "AD",
+  "perceelnummer": 6,
+  "grootte_m2": 8520,
+  "soort_grootte": "Vastgesteld",
+  "beperking": "Alleen het perceel rond het adrespunt. Controleer het volledige bouwvlak en eventuele andere percelen apart. Geen bewijs van grenzen, eigendom of rechten."
+}

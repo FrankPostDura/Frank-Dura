@@ -1,0 +1,8 @@
+[Unit]
+Description=Start openbare VGO-proef om 07.00 Nederlandse tijd
+[Timer]
+OnCalendar=*-*-* 07:00:00 Europe/Amsterdam
+AccuracySec=1s
+Persistent=false
+[Install]
+WantedBy=timers.target

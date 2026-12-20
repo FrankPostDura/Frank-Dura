@@ -1,0 +1,37 @@
+name: Verbetering voorstellen
+description: Maak een verbetering meetbaar en benoem wie het resultaat beoordeelt.
+title: "[Verbetering] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gebruik alleen openbare of fictieve voorbeelden. Deel geen dossiergegevens, namen, interne links, schermafbeeldingen of sleutels.
+  - type: textarea
+    id: aanleiding
+    attributes:
+      label: Huidige werkwijze en knelpunt
+      description: Welke rol loopt in welke fase vast? Geef één concreet voorbeeld.
+    validations:
+      required: true
+  - type: textarea
+    id: voorstel
+    attributes:
+      label: Gewenste verandering
+      description: Wat is de kleinste bruikbare wijziging? Welke actie en beslissing blijven bij een mens?
+    validations:
+      required: true
+  - type: textarea
+    id: meting
+    attributes:
+      label: Effect en acceptatie
+      description: Beschrijf de nulmeting, de streefwaarde, de onafhankelijke beoordelaar als vakrol en de proef waarmee die het resultaat toetst.
+      placeholder: Meet de controletijd in minuten voor en na de wijziging. De planeconoom moet daarbij alle opzettelijke afwijkingen blijven vinden.
+    validations:
+      required: true
+  - type: textarea
+    id: risico
+    attributes:
+      label: Risico en terugval
+      description: Wat kan er misgaan en hoe kan het team terug naar de vorige werkwijze?
+    validations:
+      required: true

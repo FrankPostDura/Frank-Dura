@@ -1,0 +1,12 @@
+{
+  "name": "heyma-pilot",
+  "interface": {"displayName": "Heyma proefomgeving"},
+  "plugins": [
+    {
+      "name": "heyma-vgo",
+      "source": {"source": "local", "path": "./heyma-vgo"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}

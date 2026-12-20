@@ -1,0 +1,16 @@
+[Unit]
+Description=Openbare Rotterdamse signalen en ochtendrapport
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=oneshot
+DynamicUser=yes
+StateDirectory=heyma
+WorkingDirectory=/opt/heyma
+ExecStart=/usr/bin/python3 -B /opt/heyma/werkdag.py --live --uit /var/lib/heyma
+TimeoutStartSec=10min
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes

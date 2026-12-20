@@ -1,0 +1,26 @@
+{
+  "name": "heyma-vgo",
+  "description": "Werk in 17 rollen aan vastgoedontwikkeling bestaande bouw met openbare bronnen en een rekenproef.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Heyma pilotteam"
+  },
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Heyma VGO | Agententeam",
+    "shortDescription": "17 rollen voor bestaande bouw",
+    "longDescription": "Geef deelopdrachten, maak een proefrapport met openbare gegevens en controleer fictieve vastgoedvarianten. Besluitvorming blijft bij het team.",
+    "developerName": "Heyma pilotteam",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Start de Heyma-demo offline met het ochtendrapport en laat de fout in V04 zien.",
+      "Maak een buurtscan voor Coolsingel 40 Rotterdam met actuele openbare bronnen.",
+      "Laat de Reviewagent de elf vragen doorlopen en benoem wat nog ontbreekt."
+    ],
+    "logo": "./assets/beeld.png",
+    "composerIcon": "./assets/beeld.png"
+  }
+}

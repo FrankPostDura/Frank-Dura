@@ -1,0 +1,109 @@
+{
+  "peildatum_nl": "2026-12-20",
+  "bronnen": {
+    "koop": {
+      "status": "opgehaald",
+      "eerste_meting": true,
+      "gelezen": 140,
+      "selectie": 140,
+      "mutaties": 0,
+      "getoond": 3,
+      "signalen": [
+        {
+          "id": "gmb-2026-592588",
+          "titel": "Aangevraagde omgevingsvergunning, Europaweg 875 3199LD Maasvlakte Rotterdam",
+          "datum": "2026-12-18",
+          "gewijzigd": "2026-12-18",
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592588.html",
+          "status": "nulmeting"
+        },
+        {
+          "id": "gmb-2026-592575",
+          "titel": "Aangevraagde omgevingsvergunning, Driemanssteeweg 56 3084CB Rotterdam",
+          "datum": "2026-12-18",
+          "gewijzigd": "2026-12-18",
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592575.html",
+          "status": "nulmeting"
+        },
+        {
+          "id": "gmb-2026-592507",
+          "titel": "Verleende omgevingsvergunning, Coolhaven 158A en 160B, 3024 AM Rotterdam",
+          "datum": "2026-12-18",
+          "gewijzigd": "2026-12-18",
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592507.html",
+          "status": "nulmeting"
+        }
+      ],
+      "bron_urls": [
+        "https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&maximumRecords=100&startRecord=1&query=%28c.product-area%3D%3Dofficielepublicaties+AND+dt.creator%3D%3D%22Rotterdam%22+AND+dt.type%3D%3D%22omgevingsvergunning%22+AND+dt.date%3E%3D%222026-12-14%22+AND+dt.date%3C%3D%222026-12-20%22%29+sortBy+dt.date%2Fsort.descending",
+        "https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&maximumRecords=100&startRecord=101&query=%28c.product-area%3D%3Dofficielepublicaties+AND+dt.creator%3D%3D%22Rotterdam%22+AND+dt.type%3D%3D%22omgevingsvergunning%22+AND+dt.date%3E%3D%222026-12-14%22+AND+dt.date%3C%3D%222026-12-20%22%29+sortBy+dt.date%2Fsort.descending"
+      ],
+      "tijd_utc": "2026-12-20T14:43:08+00:00"
+    },
+    "rvo": {
+      "status": "opgehaald",
+      "eerste_meting": true,
+      "gelezen": 1389,
+      "selectie": 53,
+      "mutaties": 0,
+      "getoond": 3,
+      "signalen": [
+        {
+          "id": "f83b6257-acbe-4cbb-a049-109603898772",
+          "titel": "ISDE: Isolatiemaatregelen woningeigenaren",
+          "datum": "2026-12-18",
+          "gewijzigd": "2026-12-18T14:47:53+00:00",
+          "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "status": "nulmeting"
+        },
+        {
+          "id": "5dc1a32e-85fc-4613-b886-7beb76a96256",
+          "titel": "Subsidieregeling Verduurzaming en Onderhoud Huurwoningen (SVOH)",
+          "datum": "2026-12-18",
+          "gewijzigd": "2026-12-18T12:34:06+00:00",
+          "url": "https://www.rvo.nl/subsidies-financiering/svoh",
+          "status": "nulmeting"
+        },
+        {
+          "id": "07102d3e-3ff5-4703-bf46-4621b8975d5f",
+          "titel": "SVVE: subsidie voor oplaadpuntenadvies en basislaadinfrastructuur",
+          "datum": "2026-12-18",
+          "gewijzigd": "2026-12-18T12:30:33+00:00",
+          "url": "https://www.rvo.nl/subsidies-financiering/svve/oplaadpuntenadvies-basislaadinfrastructuur",
+          "status": "nulmeting"
+        }
+      ],
+      "bron_urls": [
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=0",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=1",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=2",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=3",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=4",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=5",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=6",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=7",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=8",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=9",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=10",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=11",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=12",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=13",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=14",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=15",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=16",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=17",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=18",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=19",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=20",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=21",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=22",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=23",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=24",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=25",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=26",
+        "https://www.rvo.nl/api/v1/opendata/subsidies?page=27"
+      ],
+      "tijd_utc": "2026-12-20T14:43:36+00:00"
+    }
+  }
+}

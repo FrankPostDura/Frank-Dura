@@ -1,0 +1,11 @@
+# Overdracht aan applicatiebeheer
+
+## Broncode
+Gebruik deze selectie uitsluitend voor de openbare proef. Verifieer de eigenaar en installeer de GitHub-koppeling met toegang tot alleen de benodigde repository. Houd echte dossiers en sleutels buiten Git. De bijgevoegde Code- en Actions-configuratie geeft geen inzage in interne gegevens. Laat een tweede beheerder, beschermde hoofdbranch en verplichte review instellen zodra die mensen en functies beschikbaar zijn. De testworkflow start bij pushes op main, bij pull requests en op verzoek. De afzonderlijke ochtendtaak doet uitsluitend openbare leesverzoeken. Voor automatische activatie moet GitHub Actions deze workflows op de standaardbranch toestaan.
+
+## Planning op een goedgekeurde Linux-host
+De unitbestanden zijn sjablonen. Plaats de gecontroleerde code alleen-lezen in /opt/heyma, Python 3.11+ en IANA-tijdzones op de host. Laat beheer de units met systemd-analyze verify controleren, eenmalig de service draaien, de bestanden en de exitcode controleren en pas daarna de timer inschakelen. De timer start om 07.00 uur lokale tijd. Voor levering uiterlijk 07.00 uur meet je de doorlooptijd en start je eerder met een bewakingsmarge. Eén proces per statusmap. Geen mail of autonome AI. Gebruik voor weekselectie de bewaarde KOOP-selectie van zeven dagen in het weekoverleg. Er is nog geen automatische ontdubbeling over een portefeuille.
+Sta uitsluitend HTTPS naar api.pdok.nl, datasets.cbs.nl, api.3dbag.nl, geo.leefbaarometer.nl, repository.overheid.nl en www.rvo.nl toe voor de openbare dagtaak. Losse aanvullende controles gebruiken www.havensteder.nl en public.ep-online.nl. Bij ontbrekende toegang meldt de dagtaak onvolledigheid. Laat de beheerder ook gemiste runs signaleren via een onafhankelijke controle op de rapportdatum. Beoordeel mislukte deelbronnen apart. Herhaal met dezelfde statusmap, bewaar momentopnamen conform bewaarbeleid en test zomer- en wintertijd. Stop bij incidenten de timer en dienst, trek rechten in, bewaar minimale auditinformatie en val terug op handmatige broncontrole.
+
+## Afbakening
+Koppel geen interne bronnen aan deze openbare omgeving. Voor interne dossiers is afzonderlijk beheer met beperkte toegang nodig.

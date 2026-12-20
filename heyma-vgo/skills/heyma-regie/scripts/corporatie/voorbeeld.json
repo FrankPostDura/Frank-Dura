@@ -1,0 +1,26 @@
+{
+  "url": "https://www.havensteder.nl/media/FF47DB6B-068D-4658-8FC6-FF8938805593/Havensteder%20Jaarverslag%202025.pdf",
+  "sha256": "cd8626e00414c64460ac80d04f8a5e5a1616b7784ce582f9b4ae75e1f33f1c69",
+  "feiten": [
+    {
+      "pagina": 4,
+      "naam": "Opgeknapte portiekwoningen Florabuurt, Capelle aan den IJssel",
+      "aantal": 432
+    },
+    {
+      "pagina": 8,
+      "naam": "Geïsoleerde woningen uit de voorraad met label E, F of G",
+      "aantal": 350
+    },
+    {
+      "pagina": 8,
+      "naam": "Sociale huurwoningen Hof van Maasdam, Rotterdam, bouw gestart",
+      "aantal": 112
+    },
+    {
+      "pagina": 8,
+      "naam": "Opgeleverde woningen Tamboerlocatie, Rotterdam",
+      "aantal": 55
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://geo.leefbaarometer.nl/lbm3/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=lbm3%3Abuurtscore24&count=2&outputFormat=application%2Fjson&propertyName=id%2Cname%2Cgemeente%2Cyear%2Clbm%2Ckscore&CQL_FILTER=id%3D%27BU05990110%27",
+  "opgehaald_utc": "2026-12-20T14:43:41.239393+00:00",
+  "resultaat": {
+    "id": "BU05990110",
+    "name": "Stadsdriehoek",
+    "gemeente": "Rotterdam",
+    "year": 2024,
+    "lbm": 4.20717183273632,
+    "kscore": 8
+  }
+}
