@@ -2,6 +2,8 @@
 
 **Openbare demonstratie.** Hier staan 17 Codex-rollen, een buurtscan, een rekenproef en het dagelijkse ochtendrapport. Gebruik uitsluitend openbare of fictieve gegevens. Bestanden, issues, logboeken en rapporten kunnen voor iedereen zichtbaar zijn.
 
+[**Begin hier · Bekijk de vijf rolproeven en lees het ochtendrapport**](proeven/README.md)
+
 [Download de demonstratie](https://raw.githubusercontent.com/FrankPostDura/Frank-Dura/main/Heyma-demo.html) en open het opgeslagen HTML-bestand in je browser. Bekijk ook [het ochtendrapport in Actions](https://github.com/FrankPostDura/Frank-Dura/actions/workflows/ochtend.yml), [de 17 rollen](kader/rollen.txt) en [de rekenproef](toets/README.md).
 
 Open **Heyma-demo.html** voor de vaste demonstratie van 20 december 2026. Het model is illustratief. De voorbeelddossiers staan los van elkaar. Werkt zonder extern JavaScript. Een beheerde browser kan lokale HTML blokkeren. Gebruik dan de losse rapporten in toets/ en de afbeelding in bronnen/.
