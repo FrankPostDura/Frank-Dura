@@ -40,4 +40,4 @@ Geen interne portefeuille ingelezen. De ontwikkelaar selecteert met de Business 
 
 ---
 
-Eerste lokale bronproef op 20 december 2026. Zie ook [de eerste geslaagde uitvoering op GitHub](https://github.com/FrankPostDura/Frank-Dura/actions/runs/50644369770).
+Bijgewerkt op 20-12-2026 om 16.39 Nederlandse tijd · [Uitvoering en broncontrole](https://github.com/FrankPostDura/Frank-Dura/actions/runs/50645084655)
