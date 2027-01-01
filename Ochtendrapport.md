@@ -4,4 +4,4 @@ De broncontrole of verwerking is niet voltooid. Controleer de taak en de bronnen
 
 ---
 
-Bijgewerkt op 31-12-2026 om 07.56 Nederlandse tijd · [Uitvoering en broncontrole](https://github.com/FrankPostDura/Frank-Dura/actions/runs/52919414587)
+Bijgewerkt op 01-01-2027 om 07.57 Nederlandse tijd · [Uitvoering en broncontrole](https://github.com/FrankPostDura/Frank-Dura/actions/runs/53103672291)
